@@ -3,4 +3,4 @@
   * [SRS](https://github.com/CypHry/MelodyComposer/wiki/Data-preprocessing-%E2%80%93-SRS)
   * [Design](https://github.com/CypHry/MelodyComposer/wiki/Data-preprocessing-%E2%80%93-Design)
 * [Neural network](https://github.com/CypHry/MelodyComposer/wiki/Neural-network)
-  * [Design])https://github.com/CypHry/MelodyComposer/wiki/Neural-network-%E2%80%93-design)
+  * [Design](https://github.com/CypHry/MelodyComposer/wiki/Neural-network-%E2%80%93-design)
