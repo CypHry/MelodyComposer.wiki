@@ -12,6 +12,7 @@ MelodyComposer is a software for creating new melodies. The compositions should 
 
 ## Table of contents
 * [Training data](https://github.com/CypHry/MelodyComposer/wiki/Training-data)
+* [MelodyComposer](https://github.com/CypHry/MelodyComposer/wiki/MelodyComposer)
 * [Data preprocessing](https://github.com/CypHry/MelodyComposer/wiki/Data-preprocessing)
 * [Neural network](https://github.com/CypHry/MelodyComposer/wiki/Neural-network)
 * [Output processing](https://github.com/CypHry/MelodyComposer/wiki/Output-processing)
