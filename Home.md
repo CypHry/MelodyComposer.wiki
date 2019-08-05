@@ -5,9 +5,10 @@ MelodyComposer is a software for creating new melodies. The compositions should 
 ## Glossary
 |Term|Description       |
 |----|------------------|
-|DP  |Data preprocessing|
-|NN  |Neural network    |
-|OP  |Output processing |
+| MC |MelodyComposer    |
+| DP |Data preprocessing|
+| NN |Neural network    |
+| OP |Output processing |
 
 ## Table of contents
 * [Training data](https://github.com/CypHry/MelodyComposer/wiki/Training-data)
