@@ -9,3 +9,10 @@ The training data consists of the text files written in abc music notation.
 For more information about abc notation, see:
 
 <https://en.wikipedia.org/wiki/ABC_notation>
+
+## Table of contents
+
+* [Data preprocessing](https://github.com/CypHry/MelodyComposer/wiki/Data-preprocessing)
+* [Neural network](https://github.com/CypHry/MelodyComposer/wiki/Neural-network)
+* [Output processing](https://github.com/CypHry/MelodyComposer/wiki/Output-processing)
+* [References](https://github.com/CypHry/MelodyComposer/wiki/References)
