@@ -7,4 +7,5 @@
   * [Design](https://github.com/CypHry/MelodyComposer/wiki/Neural-network-%E2%80%93-design)
 * [Output processing](https://github.com/CypHry/MelodyComposer/wiki/Output-processing)
   * [SRS](https://github.com/CypHry/MelodyComposer/wiki/Output-processing-%E2%80%93-SRS)
+  * [Design](https://github.com/CypHry/MelodyComposer/wiki/Output-processing-%E2%80%93-Design)
 * [References](https://github.com/CypHry/MelodyComposer/wiki/References)
