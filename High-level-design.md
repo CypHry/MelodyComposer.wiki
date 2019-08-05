@@ -1,1 +1,1 @@
-## High level MC architecture and design 
+## High-level MC architecture and design 
