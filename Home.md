@@ -6,9 +6,7 @@ MelodyComposer is a software for creating new melodies. The compositions should 
 
 The training data consists of the text files written in abc music notation.
 
-For more information about abc notation, see:
-
-<https://en.wikipedia.org/wiki/ABC_notation>
+###### For more information about abc notation, see: <https://en.wikipedia.org/wiki/ABC_notation>
 
 ## Table of contents
 
