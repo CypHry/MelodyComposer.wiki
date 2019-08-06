@@ -8,10 +8,10 @@ The software will be written in Python with help of deep learning/artificial int
 
 ## SRS summary
 
-TODO
+> ##### TODO
 
 ## Design summary
 
-TODO  
+> ##### TODO  
 
 > ###### For more information, see:<br> * [MC SRS](https://github.com/CypHry/MelodyComposer/wiki/MelodyComposer-%E2%80%93-SRS)<br> * [MC design](https://github.com/CypHry/MelodyComposer/wiki/MelodyComposer-%E2%80%93-Design)
