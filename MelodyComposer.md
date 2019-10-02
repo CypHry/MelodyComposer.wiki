@@ -2,18 +2,18 @@
 
 ## Purpose
 
-This document is the summary of the whole project SRS and design. 
+The purpose of this page is to create high-level design of the whole project. 
 
-## Tools
+## Project design 
 
-The software will be written in Python with help of deep learning/artificial intelligence/neural network libraries available for free. The testing will involve PyUnit framework.
+The project has straightforward structure. First the input data has to be preprocessed in order to be used as an input to the neural network. Then the modelled NN will be fed with processed data. After the learning sequance some kind of generator and randomizer with NN will be used to create new music content. Last step is changing the representation of generated melodies back to human readable form (notes / abcnotation / midi / all of them).
 
-## SRS summary
+### Components 
 
-> ##### TODO
+Three main components can be extracted - data preprocessor, neural network (with generator and randomizer) and output processor.
 
-## Design summary
+#### Data preprocessor
 
-> ##### TODO  
+#### Neural network
 
-> ###### For more information, see:<br> * [MC SRS](https://github.com/CypHry/MelodyComposer/wiki/MelodyComposer-%E2%80%93-SRS)<br> * [MC design](https://github.com/CypHry/MelodyComposer/wiki/MelodyComposer-%E2%80%93-Design)
+#### Output processor
